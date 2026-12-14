@@ -1,0 +1,16 @@
+locality_id,locality,pincode,zone,income_tier,demand_weight
+1,Connaught Place,110001,Central,High,9
+2,Saket,110017,South,High,8
+3,Hauz Khas,110016,South,High,8
+4,Vasant Kunj,110070,South,High,6
+5,Dwarka,110075,West,Medium,9
+6,Janakpuri,110058,West,Medium,8
+7,Rajouri Garden,110027,West,Medium,7
+8,Rohini,110085,North,Medium,9
+9,Pitampura,110034,North,Medium,7
+10,Karol Bagh,110005,Central,Medium,7
+11,Lajpat Nagar,110024,South,Medium,8
+12,Laxmi Nagar,110092,East,Low,9
+13,Mayur Vihar,110091,East,Medium,7
+14,Preet Vihar,110092,East,Medium,6
+15,Mukherjee Nagar,110009,North,Low,6

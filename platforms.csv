@@ -1,0 +1,6 @@
+platform_id,platform_name,delivery_fee,handling_fee,free_delivery_above,price_index,speed_factor
+1,Blinkit,25,4,199,1.0,1.0
+2,Zepto,25,5,199,0.98,0.97
+3,Swiggy Instamart,30,7,149,1.03,1.08
+4,Flipkart Minutes,20,3,299,0.97,1.25
+5,Amazon Now,20,3,249,0.96,1.22

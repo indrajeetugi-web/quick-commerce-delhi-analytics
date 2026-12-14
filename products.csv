@@ -1,0 +1,41 @@
+product_id,product_name,category,base_mrp
+1,Full Cream Milk 1L,Dairy,68
+2,Eggs (6 pcs),Dairy,60
+3,Paneer 200g,Dairy,95
+4,Curd 400g,Dairy,45
+5,Butter 100g,Dairy,58
+6,Atta 5kg,Staples,260
+7,Basmati Rice 1kg,Staples,130
+8,Toor Dal 1kg,Staples,170
+9,Sugar 1kg,Staples,52
+10,Sunflower Oil 1L,Staples,155
+11,Potato 1kg,Fruits & Veg,35
+12,Onion 1kg,Fruits & Veg,40
+13,Tomato 1kg,Fruits & Veg,45
+14,Banana 6 pcs,Fruits & Veg,55
+15,Apple 1kg,Fruits & Veg,190
+16,Potato Chips 52g,Snacks,20
+17,Namkeen 200g,Snacks,60
+18,Biscuits 250g,Snacks,40
+19,Chocolate Bar,Snacks,80
+20,Instant Noodles 4pk,Snacks,56
+21,Cola 750ml,Beverages,40
+22,Packaged Juice 1L,Beverages,110
+23,Energy Drink 250ml,Beverages,125
+24,Tea 250g,Beverages,140
+25,Instant Coffee 100g,Beverages,320
+26,Shampoo 340ml,Personal Care,360
+27,Toothpaste 150g,Personal Care,95
+28,Face Wash 100ml,Personal Care,210
+29,Soap 3pk,Personal Care,150
+30,Deodorant 150ml,Personal Care,220
+31,Detergent 1kg,Household,210
+32,Dishwash Liquid 500ml,Household,110
+33,Floor Cleaner 1L,Household,190
+34,Garbage Bags 30pcs,Household,95
+35,Tissue Roll 4pk,Household,160
+36,USB-C Cable,Electronics,399
+37,Earphones,Electronics,799
+38,Power Bank 10000mAh,Electronics,1299
+39,AA Batteries 4pk,Electronics,160
+40,LED Bulb 9W,Electronics,120
